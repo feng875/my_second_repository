@@ -1,0 +1,21 @@
+# CubeMX 临时文件
+MXTmpFiles/
+.mxproject
+
+# 编译产物
+build/
+Debug/
+Release/
+cmake-build-*/
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+
+# IDE 本地配置
+.vscode/
+.settings/
+.clangd
